@@ -1,0 +1,12 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secrets and local settings (never commit)
+.env
+.env.*
+.claude/settings.local.json
+
+# Editor files
+.vscode/
+.idea/

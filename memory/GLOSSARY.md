@@ -1,0 +1,12 @@
+# GLOSSARY — Termos do projeto
+
+> Use sempre estes termos. Se encontrar um termo sem definição, pergunte antes de usar.
+
+* **Pai (design system de referência):** o design system usado como referência. Só consulta, nunca alterado.
+* **Filho:** o design system que está sendo auditado.
+* **Fundações:** os tokens (cor, tipografia, espaço, raio, borda, sombra).
+* **Token primitivo:** um valor (ex.: `azul-500`).
+* **Token semântico:** uma função (ex.: `cor-acao-primaria`), que aponta para um primitivo.
+* **Bloqueador:** problema que impede uma IA de ler e usar os tokens sem inventar nada.
+* **Skill:** instruções empacotadas que o Claude Code carrega para uma tarefa específica.
+* **[preencher]:** [preencher]
