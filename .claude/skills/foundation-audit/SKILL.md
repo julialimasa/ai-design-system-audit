@@ -35,8 +35,8 @@ O foco não é estética. É se os tokens estão **legíveis e completos para um
 
 ## Antes de começar
 
-1. Leia os links do Figma dos design systems em `context/work.md`. Se algum estiver faltando, pergunte a quem projeta. Se não houver design system de referência, pule o passo 2 e a origem do passo 4.
-2. Confirme que você tem acesso de leitura aos arquivos e diga quais páginas e coleções de variáveis consegue ler em cada um. Se não conseguir ler algo, pare e avise. Em alguns conectores, rodar um script (mesmo só de leitura) exige permissão de edição no arquivo; ter a permissão não autoriza editar. **Plano B:** se os scripts forem recusados, leia o que for possível sem script (metadados, capturas, páginas de documentação) e marque a origem de cada valor no relatório (por exemplo, "origem: documentação, não lido da variável").
+1. Leia os links do Figma dos design systems em `context/work.md`. Se algum estiver faltando, pergunte a quem projeta. Se não houver design system de referência, pule, no "Passo a passo", o passo 2 (correspondência) e a origem do passo 4.
+2. Confirme que você tem acesso de leitura aos arquivos e diga quais páginas e coleções de variáveis consegue ler em cada um. Se não conseguir ler algo, pare e avise. Se o motivo for permissão para rodar script, siga o plano B. Em alguns conectores, rodar um script (mesmo só de leitura) exige permissão de edição no arquivo; ter a permissão não autoriza editar. **Plano B:** se os scripts forem recusados, leia o que for possível sem script (metadados, capturas, páginas de documentação) e marque a origem de cada valor no relatório (por exemplo, "origem: documentação, não lido da variável").
 3. Confirme com quem projeta quais modos o {{DS_NAME}} precisa ter (por exemplo, só claro, ou claro e escuro).
 4. **Como ler as variáveis.** A ferramenta `get_variable_defs` exige uma camada selecionada e não mostra referências nem descrições. Use um script só de leitura via `use_figma`, **escrito na hora** (este repositório não traz um script pronto de inventário de variáveis), que lista coleções, modos, variáveis, referências, descrições e escopos. (Os nomes das ferramentas do conector podem mudar; confira o que está disponível.)
 
@@ -61,7 +61,7 @@ Para cada token semântico do {{DS_NAME}}, encontre o correspondente no {{REFERE
 |Correspondência|Significa|
 |-|-|
 |Igual|Mesmo nome e mesmo valor|
-|Igual\*|Igual, exceto por maiúsculas e minúsculas (ex.: `background/primary` × `Background/Primary`). Registre também em "Padrão único"|
+|Igual\*|Igual, exceto por maiúsculas e minúsculas (ex.: `fundo/base` × `Fundo/Base`). Registre também em "Padrão único"|
 |Valor diferente|Mesma função, valor diferente|
 |Nome diferente|Mesmo valor e mesma função, nome diferente|
 |Sem correspondente|Existe só no {{DS_NAME}}|
@@ -143,7 +143,7 @@ O ⚪ também é um achado: se você não conseguiu ler a informação, a IA que
 * Token semântico sem valor em um modo exigido.
 * Par de texto e fundo com contraste abaixo do mínimo.
 
-**"Mesmo valor, nomes diferentes" (bloqueador potencial):** tokens com o mesmo valor e nomes diferentes (ex.: `background/*` × `surface/*`) só viram bloqueador depois da resposta de quem projeta. Faça a pergunta neutra, em termos de uso:
+**"Mesmo valor, nomes diferentes" (bloqueador potencial):** tokens com o mesmo valor e nomes diferentes (ex.: `base/*` × `painel/*`) só viram bloqueador depois da resposta de quem projeta. Faça a pergunta neutra, em termos de uso:
 
 > "Estes tokens têm o mesmo valor. Eles têm papéis diferentes? Se sim, qual a diferença e quando usar cada um? Se não, qual deve permanecer?"
 
