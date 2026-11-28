@@ -2,9 +2,9 @@
 
 *A read-only, human-in-the-loop workflow for auditing and documenting a design system with Claude Code. Experiment in progress, in Brazilian Portuguese.*
 
-Estrutura de projeto para usar a IA como parceira na **auditoria** de um design system: ela lê o arquivo no Figma, aponta problemas e gera recomendações, e **as decisões ficam com quem projeta o design system**.
+Estrutura de projeto para usar a IA como parceira na **auditoria** de um design system: ela lê o arquivo no Figma, aponta problemas e gera recomendações e **as decisões ficam com quem projeta o design system**.
 
-> ⚠️ **É um experimento em construção.** Foi exercitado em **1 design system**, por uma pessoa. Até o momento, não foi validado por outras equipes e ainda passará por revisão de quem desenvolve código.
+> ⚠️ **É um experimento em construção.** Foi exercitado em **1 design system**, por uma pessoa. Até o momento, não foi validado por outras equipes e ainda passará por revisão de desenvolvedores.
 
 ### O que já foi exercitado e o que não foi
 
@@ -45,7 +45,7 @@ ai-design-system-audit/
 └── _archive/                   → o que sai de uso (nada é apagado)
 ```
 
-Os arquivos em `context/` e `memory/` são **modelos em branco**, você não precisa preenchê-los antes: a instalação pergunta, um item por vez, e preenche com você. Os exemplos em `examples/` são **fictícios**: nomes, valores e achados foram inventados. 
+Os arquivos em `context/` e `memory/` são **modelos em branco**. Você não precisa preenchê-los antes: a instalação pergunta, um item por vez, e preenche com você. Os exemplos em `examples/` são **fictícios**: nomes, valores e achados foram inventados. 
 
 ### Marcadores nos arquivos
 - `[preencher]` / `[a definir]`: falta uma informação sua. A IA deve perguntar, não supor.
