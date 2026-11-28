@@ -45,7 +45,7 @@ ai-design-system-audit/
 └── _archive/                   → o que sai de uso (nada é apagado)
 ```
 
-Os arquivos em `context/` e `memory/` são **modelos em branco**. Os exemplos em `examples/` são **fictícios**: nomes, valores e achados foram inventados.
+Os arquivos em `context/` e `memory/` são **modelos em branco**, você não precisa preenchê-los antes: a instalação pergunta, um item por vez, e preenche com você. Os exemplos em `examples/` são **fictícios**: nomes, valores e achados foram inventados. 
 
 ### Marcadores nos arquivos
 - `[preencher]` / `[a definir]`: falta uma informação sua. A IA deve perguntar, não supor.
@@ -61,7 +61,7 @@ Os arquivos em `context/` e `memory/` são **modelos em branco**. Os exemplos em
 7. **Uma sessão por componente,** para controlar o custo.
 
 ## Pré-requisitos
-- Claude Code instalado ([documentação oficial](https://docs.claude.com)).
+- Claude Code instalado ([documentação oficial](https://code.claude.com/docs/pt/overview)).
 - Conector do Figma, **usado só para leitura**. O conector também consegue editar arquivos: o que garante a leitura são os scripts escritos para só ler e a sua aprovação por escrito de cada versão do script. O `INSTALL.md` (passo 2) mostra como configurar.
 - Um arquivo de design system e um design system de referência para comparar (recomendado; o caso sem referência não foi exercitado).
 
