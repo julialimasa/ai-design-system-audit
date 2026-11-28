@@ -169,7 +169,7 @@ A auditoria tem duas partes, porque fundações e componentes são avaliados de 
      * não tem outro nome para o mesmo conceito;
      * não é genérico demais nem preso a um único caso.
   6. **Classificar cada item:** componente do sistema (serve a qualquer tela), composição específica (combinação de componentes para um contexto) ou peça única.
-* **Critério:** a convenção de escrita (maiúsculas, hífen, barra `/` do Figma) e o idioma dos nomes são combinados com a pessoa de desenvolvimento parceira antes de qualquer renomeação. **Sem essa pessoa:** quem projeta decide e registra a convenção como provisória, para revisar quando houver alguém de desenvolvimento.
+* **Critério:** a convenção de escrita (maiúsculas, hífen, barra `/` do Figma) e o idioma dos nomes são combinados com a pessoa de desenvolvimento parceira antes de qualquer renomeação. Registre a convenção em `context/development-context.md`. **Sem essa pessoa:** quem projeta decide e registra a convenção como provisória, para revisar quando houver alguém de desenvolvimento.
 * **[a definir por quem projeta]:** a convenção de escrita, depois do acordo com a pessoa de desenvolvimento.
 * **Saída:** tabela de vocabulário, lista de renomeações propostas e organização da biblioteca proposta.
 
@@ -239,11 +239,11 @@ A auditoria tem duas partes, porque fundações e componentes são avaliados de 
 * **Quem:** designer + pessoa de desenvolvimento parceira; IA apoia
 * **Entrada:** tokens revisados (Etapa 5) e documentação (Etapa 7)
 * **O que fazer:**
-  1. Combinar com a pessoa de desenvolvimento parceira (se não houver, registrar a etapa como pendente) o que o design entrega, o que a pessoa de desenvolvimento implementa e em qual formato.
+  1. Combinar com a pessoa de desenvolvimento parceira (se não houver, quem projeta decide e registra as decisões como provisórias) o que o design entrega, o que a pessoa de desenvolvimento implementa e em qual formato.
   2. Gerar os tokens em formato consumível por código a partir das variáveis do Figma.
   3. Conferir os valores gerados contra o Figma.
   4. Quando possível, ter os componentes em código, para a IA reutilizá-los em vez de recriá-los.
-* **[a definir por quem projeta e pela pessoa de desenvolvimento parceira]:** o formato dos tokens em código e como ele se conecta à ferramenta de destino.
+* **[a definir por quem projeta e pela pessoa de desenvolvimento parceira]:** o formato dos tokens em código e como ele se conecta à ferramenta de destino. Registre em `context/development-context.md`.
 * **Saída:** tokens em formato consumível por código, validados.
 
 ---

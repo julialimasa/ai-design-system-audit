@@ -26,7 +26,7 @@ Os componentes são construídos em cima das fundações. Se os tokens estiverem
 - **Tipo de uso:** leitura estruturada de variáveis, cruzamento entre dois arquivos, cálculo de contraste e redação do relatório.
 - **O que foi dado como input para a IA:** links dos dois arquivos do Figma, a informação de que o Lumen DS só tem modo claro e o arquivo de contexto de desenvolvimento.
 - **O que a IA devolveu como output:** relatório de auditoria com veredito, bloqueadores, tabela de correspondência com o pai, falhas com origem, pares de contraste e próximos passos.
-- **Houve iteração?** Sim, 2 rodadas. Na primeira, a IA classificou três tokens como "Sem correspondente" porque procurou o pai em uma só coleção. Ao ler todas as coleções, encontrou dois deles. Na segunda rodada, o relatório saiu corrigido.
+- **Houve iteração?** Sim, 2 rodadas. Na primeira, a IA classificou cinco tokens como "Sem correspondente" porque procurou o pai em uma só coleção. Ao ler todas as coleções, encontrou o correspondente de dois deles; os três restantes estão no relatório. Na segunda rodada, o relatório saiu corrigido.
 
 ### Uso de tokens (opcional)
 

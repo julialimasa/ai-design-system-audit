@@ -17,7 +17,7 @@ Estrutura de projeto para usar a IA como parceira na **auditoria** de um design 
 |Etapas 3 a 9 do processo|**Não exercitadas.** São proposta|
 |Uso sem design system de referência|**Não exercitado.** O método foi pensado para quem tem uma referência|
 
-Todo o conteúdo (regras, processo, skill, modelos) está em **português do Brasil**. Os nomes de pastas e arquivos estão em inglês.
+Todo o conteúdo (regras, processo, skill, modelos) está em **português do Brasil**, exceto o `INSTALL.md`, que está em inglês porque é uma instrução para a IA (a conversa com você acontece em português). Os nomes de pastas e arquivos estão em inglês.
 
 ## Para quem é
 - Designers de produto que mantêm ou constroem um design system e querem apoio de IA.
@@ -62,8 +62,8 @@ Os arquivos em `context/` e `memory/` são **modelos em branco**. Os exemplos em
 
 ## Pré-requisitos
 - Claude Code instalado ([documentação oficial](https://docs.claude.com)).
-- Conector do Figma, **usado só para leitura**. O conector também consegue editar arquivos: o que garante a leitura são os scripts escritos para só ler e a sua aprovação a cada ação. O `INSTALL.md` (passo 2) mostra como configurar.
-- Um arquivo de design system e um design system de referência para comparar.
+- Conector do Figma, **usado só para leitura**. O conector também consegue editar arquivos: o que garante a leitura são os scripts escritos para só ler e a sua aprovação por escrito de cada versão do script. O `INSTALL.md` (passo 2) mostra como configurar.
+- Um arquivo de design system e um design system de referência para comparar (recomendado; o caso sem referência não foi exercitado).
 
 ## Como começar
 1. Baixe ou clone este repositório e abra a pasta no Claude Code.
