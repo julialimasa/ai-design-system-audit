@@ -96,7 +96,7 @@ Os arquivos em `context/` e `memory/` são **modelos em branco**. Os exemplos em
 Abra uma *issue* para relatar o uso, tirar dúvidas ou sugerir melhorias. Revisões dos scripts de leitura, feitas por quem conhece código, são especialmente bem-vindas.
 
 ## Créditos
-Este projeto se apoia em ideias do curso do **Huxley Dias (PUNKMETRICS)** sobre Product OS e do curso da **Mariana Queiroz (The Starter)** sobre CLAUDE.md. [The Starter](https://www.thestarter.io/design-systems-para-ia) · [PunkMetrics](https://punkmetrics.com/courses/ai-para-designers-e-product-managers/)  
+Este projeto se apoia em ideias do [curso do **Huxley Dias (PUNKMETRICS)**](https://punkmetrics.com/courses/ai-para-designers-e-product-managers/) sobre Product OS e do [curso da **Mariana Queiroz (The Starter)**](https://www.thestarter.io/design-systems-para-ia) sobre CLAUDE.md.
 
 ## Autoria e licença
 Por Júlia Lima ([@julialimasa](https://github.com/julialimasa) · [LinkedIn](https://www.linkedin.com/in/julialima97/)). Licença: [MIT](LICENSE).
