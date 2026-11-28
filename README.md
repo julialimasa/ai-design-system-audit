@@ -2,7 +2,7 @@
 
 *A read-only, human-in-the-loop workflow for auditing and documenting a design system with Claude Code. Experiment in progress, in Brazilian Portuguese.*
 
-Estrutura de projeto para usar a IA como parceira na **auditoria** de um design system: ela lê o arquivo no Figma, aponta problemas e gera recomendações e **as decisões ficam com quem projeta o design system**.
+Estrutura de projeto para usar a IA como parceira na **auditoria** de um design system: ela lê o arquivo no Figma, aponta problemas e gera recomendações, e **as decisões ficam com quem projeta o design system**.
 
 > ⚠️ **É um experimento em construção.** Foi exercitado em **1 design system**, por uma pessoa. Até o momento, não foi validado por outras equipes e ainda passará por revisão de desenvolvedores.
 
