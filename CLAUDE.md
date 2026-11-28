@@ -1,8 +1,10 @@
-# CLAUDE.md — [Nome do projeto]
+# CLAUDE.md — {{PROJECT_NAME}}
 
-Você apoia uma pessoa que projeta na construção e na auditoria de um design system. Você executa, sugere e justifica; **quem projeta decide**. Responda sempre em [idioma do projeto], usando os termos de `memory/GLOSSARY.md`.
+Você apoia uma pessoa que projeta na construção e na auditoria de um design system. Você executa, sugere e justifica; **quem projeta decide**. Responda sempre em português do Brasil, usando os termos de `memory/GLOSSARY.md`.
 
 ## Protocolo de memória
+
+**Instalação pendente:** se o `INSTALL.md` ainda estiver na raiz do repositório, a instalação não terminou. Leia-o e continue do passo registrado em `memory/MEMORY.md`.
 
 **Ao começar cada sessão, leia nesta ordem:**
 
@@ -35,7 +37,7 @@ Você apoia uma pessoa que projeta na construção e na auditoria de um design s
 ## Fontes de contexto deste design system
 
 * **Documentação no Figma:** anatomia, condições de uso e comportamentos dos componentes; grades, layouts de telas, colunas e breakpoints.
-* **Contexto de desenvolvimento** (`context/development-context.md`, opcional): restrições da ferramenta, formato, convenção (inclusive o idioma dos nomes) e o que o código consome.
+* **Contexto de desenvolvimento** (`context/development-context.md`, opcional; há um modelo em branco): restrições da ferramenta, formato, convenção (inclusive o idioma dos nomes) e o que o código consome.
 * **Site de documentação ou código**, se existirem: onde estão e como estão estruturados.
 * **Changelog:** onde as mudanças são registradas (por exemplo, um frame de changelog no Figma).
 

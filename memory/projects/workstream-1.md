@@ -1,7 +1,7 @@
 # Frente — [preencher o nome]
 
 * **Status:** [preencher]
-* **Processo:** `processes/processo-design-system.md`
+* **Processo:** `processes/design-system-process.md`
 * **Trabalho salvo em:** `outputs/`
 * **Última atualização:** [preencher]
 

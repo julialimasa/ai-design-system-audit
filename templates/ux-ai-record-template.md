@@ -47,7 +47,7 @@ Descreva o papel da IA. Se não foi usada, registre "Tarefa manual — sem uso d
 Registre quando quiser acompanhar o custo do processo.
 
 - **Sessões ou rodadas:** (quantas)
-- **Tamanho aproximado do contexto:** (ex.: 46 mil → 285 mil tokens)
+- **Tamanho aproximado do contexto:** (ex.: de X mil para Y mil tokens, do início ao fim da sessão)
 - **Onde o custo se concentrou:** (ex.: leitura repetida do contexto, leitura de arquivos grandes)
 - **Fonte do número:** (relatório da ferramenta, estimativa sua. Diga qual)
 
@@ -90,6 +90,17 @@ Registre insights, surpresas, frustrações ou ideias que surgiram. Esses regist
 - **Economia estimada de tempo total:**
 
 ### Onde a IA mais agregou valor
+
+*(listar as tarefas ou etapas em que o ganho foi mais expressivo)*
+
 ### Onde a IA não funcionou bem ou foi desnecessária
+
+*(listar as tarefas ou etapas em que o resultado foi fraco ou o processo manual teria sido equivalente)*
+
 ### O que faria diferente no próximo ciclo
+
+*(aprendizados sobre como alimentar a IA, como estruturar os inputs, quais etapas vale automatizar e quais não)*
+
 ### Potencial de conteúdo
+
+*(ideias de conteúdo que surgiram a partir dos registros: posts, artigos, cases, apresentações)*

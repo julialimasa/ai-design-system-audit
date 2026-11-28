@@ -1,13 +1,16 @@
 // =====================================================================
 // PENDENTE DE REVISÃO POR QUEM CONHECE CÓDIGO
 // Script SOMENTE DE LEITURA para o Figma (use_figma). Não altera nada.
-// É preciso aprovação por escrito da designer antes de cada execução.
+// Só roda depois de aprovação por escrito desta versão exata.
 // Qualquer alteração neste script exige nova aprovação (memory/RULES.md).
 // Uso: levantamento de um componente (conjunto de variantes) e de suas camadas.
 // Como preencher: no Figma, clique com o botão direito no nome da página e
 // escolha "Copy link"; para o componente, selecione-o e use "Copy link to
 // selection". No link, node-id=123-456 vira '123:456'.
 // Efeito colateral: troca a página atual da sessão; o conteúdo do arquivo não muda.
+// Limites: se o id da página estiver errado, o script falha sem mensagem clara;
+// se o alvo for um componente único (não um conjunto), as camadas aparecem
+// como "variantes"; o conteúdo interno de instâncias não é percorrido.
 // =====================================================================
 
 const PAGE_ID = '[ID-DA-PAGINA]';

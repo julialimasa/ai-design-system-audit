@@ -32,7 +32,7 @@
 * Ao citar um arquivo, use o caminho completo a partir da raiz.
 * Nunca renumerar itens sem conferir todas as referências cruzadas, neste e nos demais arquivos.
 * Antes de propor uma estrutura (pastas, arquivos, agentes, processos), confira se os materiais do repositório já resolvem.
-* Todo script escrito pela IA que lê ou escreve em arquivos de design (Figma) é mostrado inteiro na conversa, com a explicação em português do que ele faz e do que não faz, e só roda depois de uma aprovação escrita. O aviso de permissão da ferramenta não substitui essa aprovação. Vale também para cada alteração em um script já aprovado. Script salvo no repositório fica marcado como "pendente de revisão por quem conhece código" até alguém revisar.
+* **Aprovação de scripts.** Todo script que lê ou escreve em arquivos de design (Figma) é mostrado inteiro na conversa, com a explicação em português do que ele faz e do que não faz, e só roda depois de uma aprovação escrita **daquela versão exata**. Qualquer alteração exige nova aprovação. O aviso de permissão da ferramenta não substitui essa aprovação. Script salvo no repositório fica marcado como "pendente de revisão por quem conhece código" até alguém revisar.
 
 ## Governança dos arquivos
 
@@ -41,4 +41,4 @@
   * **Exceção:** item que não pode ser arquivado (por exemplo, propriedade de componente no Figma) só pode ser removido com aprovação explícita, **item a item, nunca em lote**. Antes de remover, salvar uma versão nomeada no histórico do Figma. Registrar no changelog: data, item e tipo, o que mudou, onde era usado, motivo, quem aprovou e a versão salva.
 * Versionar antes de sobrescrever: `_v1`, `_v2`.
 * Registros UX + IA: um arquivo por tarefa, com a data no nome, em `outputs/records/`. Nunca são lidos no início da sessão.
-* Padrões aprendidos: quando um padrão se repete, proponha promovê-lo a regra. Depois da aprovação, o padrão sai do arquivo de padrões para o `_archive/`.
+* Padrões aprendidos: quando uma correção se repete em `memory/CORRECTIONS.md`, proponha promovê-la a regra neste arquivo. Depois da aprovação, atualize o Destino da correção e, no ciclo seguinte, mova-a para `_archive/`.
